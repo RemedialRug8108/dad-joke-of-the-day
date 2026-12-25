@@ -68,6 +68,18 @@
             color: #85735c;
         }
 
+        .reveal-button {
+            margin-top: 24px;
+            padding: 14px 28px;
+            background: #29251f;
+            color: #fffdf8;
+            border: none;
+            border-radius: 12px;
+            font-family: Georgia, serif;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
         .dedication {
             font-size: 15px;
             color: #85735c;
@@ -90,16 +102,16 @@
             Loading today's joke...
         </div>
 
+        <button class="reveal-button" id="reveal-button" hidden>
+            Reveal Punchline
+        </button>
+
         <div class="punchline" id="punchline"></div>
 
         <hr>
 
         <p class="tomorrow">
             Come back tomorrow for another joke!
-        </p>
-
-        <p class="dedication">
-            Made for Dad ❤️
         </p>
 
     </main>
@@ -109,6 +121,7 @@
         const millisecondsPerDay = 86400000;
 
         let jokes = [];
+        let displayedDate = null;
 
         async function loadJokes() {
             try {
@@ -196,8 +209,21 @@
 
             document.getElementById("punchline").textContent =
                 joke.punchline;
+            
+            if (displayedDate !== currentDate) {
+                displayedDate = currentDate;
+            
+                document.getElementById("punchline").hidden = true;
+                document.getElementById("reveal-button").hidden = false;
+            }
         }
 
+        document.getElementById("reveal-button")
+            .addEventListener("click", function () {
+                this.hidden = true;
+                document.getElementById("punchline").hidden = false;
+            });
+        
         loadJokes();
     </script>
 
