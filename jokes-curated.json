@@ -8,10 +8,10 @@
   },
   {
     "type": "general",
-    "setup": "My friend said the new Google logo has no character.",
-    "punchline": "I responded that it has six.",
+    "setup": "Did you hear about the new reversible jacket?",
+    "punchline": "I can't wait to see how it turns out.",
     "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
-    "source_row": 32116
+    "source_row": 35872
   },
   {
     "type": "general",
@@ -29,10 +29,10 @@
   },
   {
     "type": "general",
-    "setup": "Did you hear about the new reversible jacket?",
-    "punchline": "I can't wait to see how it turns out.",
+    "setup": "My friend said the new Google logo has no character.",
+    "punchline": "I responded that it has six.",
     "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
-    "source_row": 35872
+    "source_row": 32116
   },
   {
     "type": "general",
