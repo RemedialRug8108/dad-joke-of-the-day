@@ -1,0 +1,14 @@
+JOKE SOURCES
+
+This collection of 365 jokes was curated from the user-supplied copy of:
+shuttie/dadjokes (Hugging Face)
+https://huggingface.co/datasets/shuttie/dadjokes
+
+The dataset credits the Reddit Dad Jokes collection by Oktay Ozturk and states that it retained posts with at least five votes, then split them into setups and punchlines.
+
+The dataset page identifies its license as Apache License 2.0:
+https://www.apache.org/licenses/LICENSE-2.0.txt
+
+Each JSON entry records a source and source_row. The row number is one-based among the dataset's data rows, excluding the CSV header. The jokes were selected and reordered; minor spelling, punctuation and formatting corrections were made. No new jokes were composed for this collection.
+
+Individual original Reddit authors and scores are not included in the supplied CSV. The dataset's license declaration is not independent confirmation of authorship or the rights status of every individual joke. If publishing the dataset-derived collection, retain this source notice and a copy of the applicable Apache 2.0 license, and check any underlying rights as appropriate.

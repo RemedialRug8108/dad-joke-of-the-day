@@ -1,0 +1,2557 @@
+[
+  {
+    "type": "general",
+    "setup": "I keep telling people. I'm quite the salesman.",
+    "punchline": "But they don't buy it.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 11708
+  },
+  {
+    "type": "general",
+    "setup": "My friend said the new Google logo has no character.",
+    "punchline": "I responded that it has six.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32116
+  },
+  {
+    "type": "general",
+    "setup": "My friend bought a really expensive tie online, but there is a good chance it’s fake.",
+    "punchline": "I think his ascot ripped off.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32034
+  },
+  {
+    "type": "general",
+    "setup": "I thought I saw Marty McFly at the garden center yesterday.",
+    "punchline": "I'm not sure, but he had his back to the fuchsias.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2142
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the new reversible jacket?",
+    "punchline": "I can't wait to see how it turns out.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35872
+  },
+  {
+    "type": "general",
+    "setup": "I bought a coffee table but I might send it back.",
+    "punchline": "It doesn't taste anything like coffee.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10930
+  },
+  {
+    "type": "general",
+    "setup": "My dad keeps getting angry at me about that time I put superglue on his football.",
+    "punchline": "He just can't let it go.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 20349
+  },
+  {
+    "type": "general",
+    "setup": "I just sat next to a baby on a 12 hour flight. I had no idea that someone could cry for 12 hours straight.",
+    "punchline": "Even the baby seemed impressed.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15602
+  },
+  {
+    "type": "general",
+    "setup": "I went to the doctor yesterday. He said I have onomatopoeia. I asked him if it was bad.",
+    "punchline": "Doctor: It's exactly what it sounds like.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35579
+  },
+  {
+    "type": "general",
+    "setup": "A man selling a mattress asked, “Do you want to buy this mattress?”",
+    "punchline": "“I'm not sure. I'll have to sleep on it.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25312
+  },
+  {
+    "type": "general",
+    "setup": "My wife believes in psychics, and I don’t.",
+    "punchline": "So we had to settle for a happy medium.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5836
+  },
+  {
+    "type": "general",
+    "setup": "I have joke about left-handers.",
+    "punchline": "The only issue is I’m having trouble finding the right audience.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2178
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the viking that haggled all day and night to get the best price for his ship?",
+    "punchline": "It was quite an oar-deal.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12194
+  },
+  {
+    "type": "general",
+    "setup": "I saw a mosquito in the kitchen. I could have killed it, but I let it fly away.",
+    "punchline": "That's probably going to come back to bite me later.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15185
+  },
+  {
+    "type": "general",
+    "setup": "My son Luke loves that we named our children after Star Wars characters.",
+    "punchline": "Our daughter Chewbacca, not so much.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 17202
+  },
+  {
+    "type": "general",
+    "setup": "Why do fishermen always play football?",
+    "punchline": "They've got the best tackle in the world.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5367
+  },
+  {
+    "type": "general",
+    "setup": "I have a great relationship with my recliner.",
+    "punchline": "We go way back.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12103
+  },
+  {
+    "type": "general",
+    "setup": "How do you keep bacon from curling in the pan?",
+    "punchline": "You take away their little brooms.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32144
+  },
+  {
+    "type": "general",
+    "setup": "I got fired from my job at the pasta factory.",
+    "punchline": "After a fusilli mistakes.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25373
+  },
+  {
+    "type": "general",
+    "setup": "What do you call a stage performance about a dictionary?",
+    "punchline": "A play on words.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32060
+  },
+  {
+    "type": "general",
+    "setup": "My instinct comes from the money I spent for college.",
+    "punchline": "You could say I paid for that in tuition.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 26888
+  },
+  {
+    "type": "general",
+    "setup": "I tried to tell a chemistry joke.",
+    "punchline": "I couldn't get a reaction.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5303
+  },
+  {
+    "type": "general",
+    "setup": "If a miniature ship has a 3ft mast.",
+    "punchline": "Could you call that a yard sail.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 3317
+  },
+  {
+    "type": "general",
+    "setup": "I got fired from my lawn maintenance job.",
+    "punchline": "I just wasn’t cutting it.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10195
+  },
+  {
+    "type": "general",
+    "setup": "Why can't you email a document to a Jedi?",
+    "punchline": "Because attachments are forbidden.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25590
+  },
+  {
+    "type": "general",
+    "setup": "My dad parked next to a campsite on a lake that had tons of ducks. He asked me what. I thought of it,.",
+    "punchline": "I told him it looks fowl.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25554
+  },
+  {
+    "type": "general",
+    "setup": "What did the waitress say to the man who wouldn't stop staring at her while she refilled his glass?",
+    "punchline": "Take a pitcher, it'll last longer.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 101
+  },
+  {
+    "type": "general",
+    "setup": "I just bought a box of burned out lightbulbs.",
+    "punchline": "For watt it's worth, it wasn't a bright idea on my part.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25033
+  },
+  {
+    "type": "general",
+    "setup": "Why is a baseball team similar to a muffin?",
+    "punchline": "They both rely on the batter.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 16165
+  },
+  {
+    "type": "general",
+    "setup": "A Velcro salesman knocked on my door and said I should be using Velcro to tie my stuff down.",
+    "punchline": "I told him I would rather knot.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 37771
+  },
+  {
+    "type": "general",
+    "setup": "My neighbor came knocking on my door at 2:30 am. Unbelievable.",
+    "punchline": "Luckily I was still up playing my bagpipes.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12012
+  },
+  {
+    "type": "general",
+    "setup": "The little old lady didn’t always live in a shoe.",
+    "punchline": "She once had a house, but when she couldn’t pay the mortgage… The bank gave her the boot.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 33840
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the Trekkie who sold all his Star Trek merch?",
+    "punchline": "He was stuck between a Spock and a hard place.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12033
+  },
+  {
+    "type": "general",
+    "setup": "I started my own cooking show in Egypt.",
+    "punchline": "It's called: Wok like an Egyptian.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25190
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the bitter computer technician?",
+    "punchline": "He had a microchip on his shoulder.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45071
+  },
+  {
+    "type": "general",
+    "setup": "I went to the psychic and accidentally broke her crystal ball.",
+    "punchline": "It cost me a fortune.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15869
+  },
+  {
+    "type": "general",
+    "setup": "The press found out there is a secret vegetable garden in the White House.",
+    "punchline": "The White House leeks made headlines.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10238
+  },
+  {
+    "type": "general",
+    "setup": "I went to the zoo yesterday and saw a baguette in a cage.",
+    "punchline": "The zookeeper told me it was bread in captivity.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30581
+  },
+  {
+    "type": "general",
+    "setup": "My dad hates the ocean, but the other day he bought a boat.",
+    "punchline": "He never could resist a good sail.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 8886
+  },
+  {
+    "type": "general",
+    "setup": "When I was in high school, our prank was to release pigs with 1, 3 and 5 painted on them. After looking for 2 and 4 like crazy, they would think…",
+    "punchline": "That's odd.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 29610
+  },
+  {
+    "type": "general",
+    "setup": "I had a silver dollar, but then my dog got a hold of it.",
+    "punchline": "Now I have a bitcoin.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25107
+  },
+  {
+    "type": "general",
+    "setup": "A man was fired from the keyboard factory.",
+    "punchline": "Because he put in extra shifts.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 22274
+  },
+  {
+    "type": "general",
+    "setup": "My wife asked how. I felt about split pea soup. I said.",
+    "punchline": "I was a little divided on the subject.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 50131
+  },
+  {
+    "type": "general",
+    "setup": "My friend went to a wedding yesterday. He said it was very emotional.",
+    "punchline": "Even the cake was in tiers.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25188
+  },
+  {
+    "type": "general",
+    "setup": "My wife is furious at my rare penny collection.",
+    "punchline": "She says it completely lacks common cents.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5011
+  },
+  {
+    "type": "general",
+    "setup": "My friend asked me if I wanted to go on a trip to France with him.",
+    "punchline": "I said sure, what have I got Toulouse.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2165
+  },
+  {
+    "type": "general",
+    "setup": "How big is an AT-AT on Star Wars?",
+    "punchline": "Four Imperial Feet.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 27462
+  },
+  {
+    "type": "general",
+    "setup": "What do you call a wandering caveman?",
+    "punchline": "A meanderthal.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 22278
+  },
+  {
+    "type": "general",
+    "setup": "I just read that a farmer wanted to marry his horse.",
+    "punchline": "He wanted a stable relationship.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45607
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the crushed chickpea?",
+    "punchline": "It gained fame post-hummusly.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42355
+  },
+  {
+    "type": "general",
+    "setup": "My dad was making a fuss about a baby deer in our backyard.",
+    "punchline": "I told him to stop fawning over it.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15047
+  },
+  {
+    "type": "general",
+    "setup": "I was going to build a machine that minted quarters but I decided not to.",
+    "punchline": "It just didn't make cents.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15509
+  },
+  {
+    "type": "general",
+    "setup": "I just found out that my wife is a gold digger.",
+    "punchline": "So now we're celebrating her new career as an industrial miner.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15199
+  },
+  {
+    "type": "general",
+    "setup": "I Tried To Sue The Airline For Misplacing My Luggage.",
+    "punchline": "I lost my case.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25110
+  },
+  {
+    "type": "general",
+    "setup": "My dad gave away all of his dead batteries today.",
+    "punchline": "Free of charge.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15942
+  },
+  {
+    "type": "general",
+    "setup": "Why did the sailor ground his son?",
+    "punchline": "His grades were below C level.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12365
+  },
+  {
+    "type": "general",
+    "setup": "My son said he wants to be an accountant when he grows up.",
+    "punchline": "I warned him it’s an accrual, accrual world.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 23658
+  },
+  {
+    "type": "general",
+    "setup": "My son pulled up a chair next to me while I was playing poker today and said I wanna watch.",
+    "punchline": "I replied Go get a job and buy one yourself then.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25628
+  },
+  {
+    "type": "general",
+    "setup": "My friend recently started a band called duvet.",
+    "punchline": "They only play covers.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35299
+  },
+  {
+    "type": "general",
+    "setup": "My friend told me he was using sodium hydroxide to clean his pillows.",
+    "punchline": "What a weird thing to lye about.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15930
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the farmer who was found dead in his chicken coop?",
+    "punchline": "Police suspect fowl play.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15423
+  },
+  {
+    "type": "general",
+    "setup": "I wanted to buy some hindsight.",
+    "punchline": "But I didn't have $20.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25544
+  },
+  {
+    "type": "general",
+    "setup": "My friend couldn't afford his water bill. So…",
+    "punchline": "I sent him a get well soon card.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10871
+  },
+  {
+    "type": "general",
+    "setup": "What do you call a turtle crossed with a porcupine?",
+    "punchline": "A slowpoke.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12058
+  },
+  {
+    "type": "general",
+    "setup": "In college I studied American history and fashion design.",
+    "punchline": "My final project was Gettysburg, a dress.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 11601
+  },
+  {
+    "type": "general",
+    "setup": "I was sailing my boat when a massive hand rose out of the water and then slowly disappeared.",
+    "punchline": "I thought, “That's the biggest wave I've ever seen.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 50814
+  },
+  {
+    "type": "general",
+    "setup": "I got an offer for an interview at T-Mobile. Mom: what would you do if you got the job there.",
+    "punchline": "Me: Cell phones.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45195
+  },
+  {
+    "type": "general",
+    "setup": "How does Cinderella cut her nails?",
+    "punchline": "With glass clippers.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2185
+  },
+  {
+    "type": "general",
+    "setup": "In college I took a class on braille.",
+    "punchline": "The professor said we'll probably touch on everything.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 21534
+  },
+  {
+    "type": "general",
+    "setup": "I was browsing the internet looking at prices for a new PC. I was asked if I intended to buy.",
+    "punchline": "I said no, I was just Windows™ shopping.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30731
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the time Bob Dylan did a show in a prison?",
+    "punchline": "It was a captive audience.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25119
+  },
+  {
+    "type": "general",
+    "setup": "I used to be the CEO of an origami company.",
+    "punchline": "Unfortunately it folded.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30752
+  },
+  {
+    "type": "general",
+    "setup": "I saw a hot dog vendor today.",
+    "punchline": "She was good-looking, but I don't really need a dog.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35618
+  },
+  {
+    "type": "general",
+    "setup": "I have two brothers that live here and I do have one sister as well.",
+    "punchline": "She’s abroad.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15410
+  },
+  {
+    "type": "general",
+    "setup": "What's the difference between a poorly dressed man on a bicycle and a nicely dressed man on a tricycle?",
+    "punchline": "A tire.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42162
+  },
+  {
+    "type": "general",
+    "setup": "I was at the DMV when my wife called. She asked me, “Are you paying your ticket, or just standing there?”",
+    "punchline": "I told her, “It's a fine line.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5639
+  },
+  {
+    "type": "general",
+    "setup": "My wife said I won’t advance in my career because I procrastinate too much.",
+    "punchline": "I said, “Oh yeah? Just you wait.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25315
+  },
+  {
+    "type": "general",
+    "setup": "I used to work with a guy named. Rick. O'Shea.",
+    "punchline": "But he bounces from job to job.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42074
+  },
+  {
+    "type": "general",
+    "setup": "I was at a restaurant with my friends but they left before the 3rd course.",
+    "punchline": "I was deserted.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45761
+  },
+  {
+    "type": "general",
+    "setup": "I asked my dad what his new year's resolution was.",
+    "punchline": "He looked at me and said 1080p.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5342
+  },
+  {
+    "type": "general",
+    "setup": "I just got a notification telling me that I needed to update my phone.",
+    "punchline": "So I told it that I recently lost my job and I'm seeing this new woman.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15012
+  },
+  {
+    "type": "general",
+    "setup": "How does Darth Vader like his steaks?",
+    "punchline": "Well, done done done, done da done, done da done.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 11199
+  },
+  {
+    "type": "general",
+    "setup": "If there was a film about a car towing a boat,?",
+    "punchline": "Would there be a trailer?",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 3559
+  },
+  {
+    "type": "general",
+    "setup": "What does Spock say when he changes a fluorescent light bulb?",
+    "punchline": "Live long and phosphor.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 27634
+  },
+  {
+    "type": "general",
+    "setup": "I bought my daughter a locket and put her picture in it.",
+    "punchline": "Now she is independent.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5239
+  },
+  {
+    "type": "general",
+    "setup": "My dad told me this when I got us pizza today: “Tell him to slice it in four.”",
+    "punchline": "“I can't eat eight.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30446
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the two thieves who stole a calendar?",
+    "punchline": "They each got six months.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25056
+  },
+  {
+    "type": "general",
+    "setup": "I wanted to make a reservation for a table at the library today.",
+    "punchline": "Too bad they were completely booked.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25217
+  },
+  {
+    "type": "general",
+    "setup": "I was bored so I recently decided to try picking up the piano again.",
+    "punchline": "Boy was it heavy.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2062
+  },
+  {
+    "type": "general",
+    "setup": "I decided to make my own wheel. It didn't take long, really.",
+    "punchline": "I cut corners.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5042
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the semi-colon that broke the law?",
+    "punchline": "He was given two consecutive sentences.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2182
+  },
+  {
+    "type": "general",
+    "setup": "What did the football player say to the flight attendant?",
+    "punchline": "Put me in coach.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 19941
+  },
+  {
+    "type": "general",
+    "setup": "My neighbor's baby goats. are always running around breaking stuff and causing havoc.",
+    "punchline": "Some people's kids.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2109
+  },
+  {
+    "type": "general",
+    "setup": "What do you call a dirty window on the back side of a house?",
+    "punchline": "A pane in the rear to clean.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12251
+  },
+  {
+    "type": "general",
+    "setup": "I got an email from Google that said, “At Google Earth, we can even read maps backwards.”",
+    "punchline": "And so I thought, “That's just spam.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15281
+  },
+  {
+    "type": "general",
+    "setup": "My son got in trouble today because he told me his bed was a mess.",
+    "punchline": "Then i found out he'd made the whole thing up.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25582
+  },
+  {
+    "type": "general",
+    "setup": "What did Yoda say when he saw himself in 4K?",
+    "punchline": "HDMI.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12473
+  },
+  {
+    "type": "general",
+    "setup": "I got stuck in the loft last night.",
+    "punchline": "That was problem-attic.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45056
+  },
+  {
+    "type": "general",
+    "setup": "I used to have a job collecting leaves.",
+    "punchline": "I was raking it in.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32290
+  },
+  {
+    "type": "general",
+    "setup": "I was eating at an Indian restaurant and the server said, “Curry ok. ” I said, “Fine.",
+    "punchline": "One song, but then I want dessert.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25247
+  },
+  {
+    "type": "general",
+    "setup": "My dad called to tell me he just ruined his year.",
+    "punchline": "He spilled a full cup of coffee on his calendar.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15835
+  },
+  {
+    "type": "general",
+    "setup": "I was venting to my dad about how frustrating it is to still be stuck in undergrad. He told me not to worry, I'm still in my prime.",
+    "punchline": "I'm 23.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25644
+  },
+  {
+    "type": "general",
+    "setup": "My wife was leaving for work and told me she was heading off.",
+    "punchline": "I told her I'd prefer that she leave her head on.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5289
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the pasta chef who went bankrupt?",
+    "punchline": "He suddenly found himself penneless.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32204
+  },
+  {
+    "type": "general",
+    "setup": "Why do pigs make good cheerleaders?",
+    "punchline": "They'll always root for you.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25595
+  },
+  {
+    "type": "general",
+    "setup": "I have an idea for a barbeque-flavoured breakfast cereal.",
+    "punchline": "I call it Mesquite O's.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 50305
+  },
+  {
+    "type": "general",
+    "setup": "I got to meet the tallest man in the world last week.",
+    "punchline": "I was disappointed by how he looked down on everyone else.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35220
+  },
+  {
+    "type": "general",
+    "setup": "I asked my tailor why he made my pants without a zipper.",
+    "punchline": "He answered, You're on the no-fly list.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10174
+  },
+  {
+    "type": "general",
+    "setup": "I was walking the dogs, and some guy came up and asked me if they’re jack russels.",
+    "punchline": "I said “nah mate, they’re mine”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10672
+  },
+  {
+    "type": "general",
+    "setup": "I tried to sneak into a Star Trek convention disguised as a Doctor.",
+    "punchline": "The security guard suspected I was not the Real McCoy.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25913
+  },
+  {
+    "type": "general",
+    "setup": "Why did the poker player get fired from the origami factory?",
+    "punchline": "He refused to fold.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 22051
+  },
+  {
+    "type": "general",
+    "setup": "I asked the phlebotomist to proofread my book report while I donated blood.",
+    "punchline": "She said I was typo negative.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35881
+  },
+  {
+    "type": "general",
+    "setup": "I tried to change my Reddit password to “beefstew,” but I couldn't.",
+    "punchline": "It wasn't stroganoff.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 50895
+  },
+  {
+    "type": "general",
+    "setup": "I was going to buy a shopping trolley at the supermarket.",
+    "punchline": "But I didn't have anything to put it in.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5118
+  },
+  {
+    "type": "general",
+    "setup": "I just gave my Dad his 50th birthday card.",
+    "punchline": "He told me that one would have been enough.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2090
+  },
+  {
+    "type": "general",
+    "setup": "I’m so glad that my moody teenagers are getting into financial planning.",
+    "punchline": "They are constantly saying, “Dad, please leave me a loan.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 24123
+  },
+  {
+    "type": "general",
+    "setup": "I bought my son a refrigerator for his birthday.",
+    "punchline": "I can’t wait to see his face light up when he opens it.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 22010
+  },
+  {
+    "type": "general",
+    "setup": "I was gonna give archery a shot.",
+    "punchline": "But there’s too many drawbacks.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10033
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the bad Chinese chef?",
+    "punchline": "He made Egg Foo Wrong.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5481
+  },
+  {
+    "type": "general",
+    "setup": "I tried taking a vow of silence.",
+    "punchline": "It’s easier said than done.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35192
+  },
+  {
+    "type": "general",
+    "setup": "I used to date this pirate chiropractor.",
+    "punchline": "But she was holding me back.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45115
+  },
+  {
+    "type": "general",
+    "setup": "My dad told me to finish his bird painting. He painted the head, torso and legs.",
+    "punchline": "To be honest, I just winged it.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35577
+  },
+  {
+    "type": "general",
+    "setup": "I was going to jump rope for exercise this am. But…",
+    "punchline": "I ended up skipping it.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30906
+  },
+  {
+    "type": "general",
+    "setup": "I have run two marathons in one day before.",
+    "punchline": "My first and my last.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15881
+  },
+  {
+    "type": "general",
+    "setup": "As I was rowing my boat towards the shore, a small black bird stopped me from docking.",
+    "punchline": "Quoth the raven, “Never moor.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 11748
+  },
+  {
+    "type": "general",
+    "setup": "My dad just laid this one on me. Me: dad do you even know what an Emo is.",
+    "punchline": "Dad: of course I do, it's a bird that can't fly.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35358
+  },
+  {
+    "type": "general",
+    "setup": "I asked the tallest man in the world if he was really 10' 4.",
+    "punchline": "He said, affirmative.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45239
+  },
+  {
+    "type": "general",
+    "setup": "My son wanted to see the orchestra, but I said he couldn't.",
+    "punchline": "There was too much sax and violins.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15195
+  },
+  {
+    "type": "general",
+    "setup": "I bought the best ever seasoning for my mutton.",
+    "punchline": "It’s the Greatest Of All Thyme.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 50392
+  },
+  {
+    "type": "general",
+    "setup": "My wife always records her haircut on her phone when she goes to the hairdressers.",
+    "punchline": "I think she watches the highlights later.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15216
+  },
+  {
+    "type": "general",
+    "setup": "I just failed my final exam to become an elevator mechanic.",
+    "punchline": "I was wrong on so many levels.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15341
+  },
+  {
+    "type": "general",
+    "setup": "My dad found a newt in our pond once. He took it out and told us he was going to name it Tiny.",
+    "punchline": "Because it was my newt.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30568
+  },
+  {
+    "type": "general",
+    "setup": "I had a new theory about buckets.",
+    "punchline": "Unfortunately, it didn't hold water.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 50987
+  },
+  {
+    "type": "general",
+    "setup": "My wife thinks. I'm taking too much time mowing the lawn.",
+    "punchline": "She said: Stop beating around the bush and get to it!",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25418
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the Tupperware sales lady getting arrested. She put up a fight?",
+    "punchline": "It took five officers to container.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25314
+  },
+  {
+    "type": "general",
+    "setup": "I was so bored I memorized six pages of a dictionary.",
+    "punchline": "I learned next to nothing.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10220
+  },
+  {
+    "type": "general",
+    "setup": "I told my dad I want to see Spider-Man: Far From Home.",
+    "punchline": "He said, “But son, it's the same film if you watch it here.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12316
+  },
+  {
+    "type": "general",
+    "setup": "I had to quit my last job. All I did was test soft drinks.",
+    "punchline": "It was just soda grading.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30524
+  },
+  {
+    "type": "general",
+    "setup": "A sloth walks into a bar, waves to get the bartender’s attention, and says, “I’ll have… a soda water.”",
+    "punchline": "The bartender replies, “Why the long paws?”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 41649
+  },
+  {
+    "type": "general",
+    "setup": "My wife yelled at me, telling me to put the toilet seat down.",
+    "punchline": "Don't know why I was carrying it around in the first place.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32302
+  },
+  {
+    "type": "general",
+    "setup": "My dad was complaining how hot it is.",
+    "punchline": "I told him to get a couple of fans He said he just isn't popular enough.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45579
+  },
+  {
+    "type": "general",
+    "setup": "My wife said I needed to go to the hospital after getting a deep cut. I refused.",
+    "punchline": "She told me suture self.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42380
+  },
+  {
+    "type": "general",
+    "setup": "I was in a long-term relationship with a rollercoaster operator.",
+    "punchline": "It had it's ups and downs.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2076
+  },
+  {
+    "type": "general",
+    "setup": "I went to the fridge to make a salad.",
+    "punchline": "I was looking for the lettuce but there was none romaining.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15357
+  },
+  {
+    "type": "general",
+    "setup": "I saw a car with a “How am I driving?” bumper sticker.",
+    "punchline": "So I called the phone number listed and said, “I think it’s with your steering wheel.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30691
+  },
+  {
+    "type": "general",
+    "setup": "My wife just put on a dress and asked me to zip it I'm not sure why.",
+    "punchline": "I wasn't even talking.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45561
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the sheep that looks like Lady Gaga?",
+    "punchline": "It was shorn this way.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5184
+  },
+  {
+    "type": "general",
+    "setup": "I just saw my wife trip and fall, while carrying a laundry basket full of ironed clothes.",
+    "punchline": "I watched it all unfold.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 50778
+  },
+  {
+    "type": "general",
+    "setup": "My friend got me a blindfold for my birthday.",
+    "punchline": "I can't see myself wearing it though.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15003
+  },
+  {
+    "type": "general",
+    "setup": "Why can't you trust a softball pitcher?",
+    "punchline": "Because they use underhanded tactics.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10685
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the nationwide sting operation on those who mix drinks?",
+    "punchline": "Many of them are behind bars now.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45059
+  },
+  {
+    "type": "general",
+    "setup": "My wife tried to force feed me some lettuce.",
+    "punchline": "I responded with leaf me alone.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5275
+  },
+  {
+    "type": "general",
+    "setup": "My wife dated a professional clown before she met me.",
+    "punchline": "I had some pretty big shoes to fill.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42396
+  },
+  {
+    "type": "general",
+    "setup": "My dad always has two pairs of shorts while golfing.",
+    "punchline": "Just in case he has a hole in one.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30036
+  },
+  {
+    "type": "general",
+    "setup": "I wasn’t sure how comfortable my new couch would be.",
+    "punchline": "But sofa so good.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15015
+  },
+  {
+    "type": "general",
+    "setup": "I went to a VERY formal Italian restaurant last night.",
+    "punchline": "They only served bowtie pasta.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15885
+  },
+  {
+    "type": "general",
+    "setup": "Of all the classes I took in college, Ancient History was the worst.",
+    "punchline": "My teacher would just Babylon.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 26956
+  },
+  {
+    "type": "general",
+    "setup": "I was the top student in my class until my teacher gave me very low marks.",
+    "punchline": "She degraded me.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25671
+  },
+  {
+    "type": "general",
+    "setup": "I haven’t slept for three days.",
+    "punchline": "That would be too long.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2249
+  },
+  {
+    "type": "general",
+    "setup": "My wife asked me to vacuum the floor.",
+    "punchline": "I said come on, that is beneath me.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35514
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear the name of the new, extremely tall female Transformer?",
+    "punchline": "Amazon Prime.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5528
+  },
+  {
+    "type": "general",
+    "setup": "My friend wanted me to send him a pun, so I emailed him Macbeth. doc as an attachment.",
+    "punchline": "It’s a play on Word.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35257
+  },
+  {
+    "type": "general",
+    "setup": "My wife told me to take the spider out rather than kill it.",
+    "punchline": "We got some drinks, cool guy, he wants to be a web developer.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42322
+  },
+  {
+    "type": "general",
+    "setup": "I went to the boomerang store the other day.",
+    "punchline": "They have a great return policy.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 22220
+  },
+  {
+    "type": "general",
+    "setup": "The salesman at the store tried to get me to buy protection for my phone.",
+    "punchline": "I thought they made a pretty good case...",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 26920
+  },
+  {
+    "type": "general",
+    "setup": "How does a Lego man measure his shoe-size?",
+    "punchline": "In square feet.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12069
+  },
+  {
+    "type": "general",
+    "setup": "I just saw Les Misérables in the theater. Personally…",
+    "punchline": "I think the whole rebellion thing was staged.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15140
+  },
+  {
+    "type": "general",
+    "setup": "I used to think I was indecisive. Now…",
+    "punchline": "I’m not so sure.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5027
+  },
+  {
+    "type": "general",
+    "setup": "My wife said our kids were like two peas in a pod.",
+    "punchline": "I said there's only one p in pod.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45713
+  },
+  {
+    "type": "general",
+    "setup": "My friend told me a joke about The Raven.",
+    "punchline": "It was in Poe taste.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25124
+  },
+  {
+    "type": "general",
+    "setup": "The liquor store has a baseball team.",
+    "punchline": "They're not the best, but they'll definitely give you a rum for your money.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 14691
+  },
+  {
+    "type": "general",
+    "setup": "I was just in Oklahoma.",
+    "punchline": "It was OK.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15671
+  },
+  {
+    "type": "general",
+    "setup": "I just cross-bred a crocodile and a homing pigeon.",
+    "punchline": "I expect that'll come back to bite me.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5946
+  },
+  {
+    "type": "general",
+    "setup": "I have a friend who can tell what a kitchen top is made of just by touching it.",
+    "punchline": "He's counter-intuitive.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5647
+  },
+  {
+    "type": "general",
+    "setup": "What do you call it when a dentist pulls the wrong tooth?",
+    "punchline": "Accidental.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42180
+  },
+  {
+    "type": "general",
+    "setup": "I used to have a fear of speed bumps. But…",
+    "punchline": "I slowly got over it.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15610
+  },
+  {
+    "type": "general",
+    "setup": "My friend said, “I can’t remember what the 21st letter of the alphabet is.”",
+    "punchline": "I said, “That sounds like a U problem.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42186
+  },
+  {
+    "type": "general",
+    "setup": "I had a date yesterday. I have one today. And tomorrow. and the day after.",
+    "punchline": "I hate being a calendar.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5399
+  },
+  {
+    "type": "general",
+    "setup": "I just received my first universal remote.",
+    "punchline": "This changes everything.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25268
+  },
+  {
+    "type": "general",
+    "setup": "I recently gave a large sum of money to a corn farmer.",
+    "punchline": "It was a major stalk investment.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 47699
+  },
+  {
+    "type": "general",
+    "setup": "That pig just asked me to do his laundry.",
+    "punchline": "What a load of hog wash.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12209
+  },
+  {
+    "type": "general",
+    "setup": "I have kleptomania, but when when it gets bad.",
+    "punchline": "I take something for it.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15414
+  },
+  {
+    "type": "general",
+    "setup": "I was at the bowling alley when all the staff walked out.",
+    "punchline": "They all went on strike and the manager went spare.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2131
+  },
+  {
+    "type": "general",
+    "setup": "I just found out someone has been adding soil to my garden.",
+    "punchline": "The plot thickens.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 3333
+  },
+  {
+    "type": "general",
+    "setup": "My friend asked me to help him rob a bakery.",
+    "punchline": "I was nervous, but he said it'd be a whisk worth taking.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32242
+  },
+  {
+    "type": "general",
+    "setup": "I wasn’t allowed to bring my board game on to the plane as a carry on luggage.",
+    "punchline": "They said the Risk was too big.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35084
+  },
+  {
+    "type": "general",
+    "setup": "I always wanted to follow my dear Dad as a commercial fisherman.",
+    "punchline": "But his Net income always put me off.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 6151
+  },
+  {
+    "type": "general",
+    "setup": "My wife said nothing rhymes with orange.",
+    "punchline": "I said No it doesn't.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35856
+  },
+  {
+    "type": "general",
+    "setup": "I told my boss that I was tired of being a human cannonball.",
+    "punchline": "Then he fired me.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2309
+  },
+  {
+    "type": "general",
+    "setup": "I bought a dog from a blacksmith the other day.",
+    "punchline": "As soon as I got him home, he made a bolt for the door.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 50456
+  },
+  {
+    "type": "general",
+    "setup": "I went to blockbuster years ago and asked for a copy of batman forever.",
+    "punchline": "The cashier said you have to bring it back in 2 days.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35335
+  },
+  {
+    "type": "general",
+    "setup": "My friends keep asking me why I buy so many knives, scissors, and axes. I can't help it.",
+    "punchline": "I love cutting edge technology.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35017
+  },
+  {
+    "type": "general",
+    "setup": "My friend asked me what I thought about his miniature windmill.",
+    "punchline": "I told him, “Not a huge fan.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10017
+  },
+  {
+    "type": "general",
+    "setup": "My friend just won the world championship of competitive origami.",
+    "punchline": "He's great at folding under pressure.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2218
+  },
+  {
+    "type": "general",
+    "setup": "My dad was complaining that he had a dad bod.",
+    "punchline": "To me it was just a father figure.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42240
+  },
+  {
+    "type": "general",
+    "setup": "My wife is threatening to leave me because I’m addicted to wearing a new T-shirt every half an hour.",
+    "punchline": "I said, “Wait, I can change.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15638
+  },
+  {
+    "type": "general",
+    "setup": "I told my doctor I broke my arm in three places.",
+    "punchline": "He said Well don't to those places then.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35708
+  },
+  {
+    "type": "general",
+    "setup": "My friend bought some fragrance infused sticks even though he knows I hate the smell.",
+    "punchline": "He is so Incensetive.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35677
+  },
+  {
+    "type": "general",
+    "setup": "What’s a cookie’s standard unit for force?",
+    "punchline": "A Fig Newton.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 22339
+  },
+  {
+    "type": "general",
+    "setup": "I just realized my wife left me because of my obsession with reducing fractions.",
+    "punchline": "Oh well, hindsight is 1.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15828
+  },
+  {
+    "type": "general",
+    "setup": "I just lost 20% of my couch.",
+    "punchline": "Ouch.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25712
+  },
+  {
+    "type": "general",
+    "setup": "My wife is so unreasonable. First she told me to get a baby monitor Then she told me she doesn’t want lizards in the house.",
+    "punchline": "Make up your mind.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25055
+  },
+  {
+    "type": "general",
+    "setup": "What do you call a factory that makes good products?",
+    "punchline": "Satisfactory.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32041
+  },
+  {
+    "type": "general",
+    "setup": "I have a French stepdad.",
+    "punchline": "He's my faux pas.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35690
+  },
+  {
+    "type": "general",
+    "setup": "My friend and I both started taxi companies at the same time, but mine lasted longer.",
+    "punchline": "I guess I drove him out of business.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42342
+  },
+  {
+    "type": "general",
+    "setup": "How did the Ewoks manage to sneak up on Han Solo, Chewbacca and Luke Skywalker?",
+    "punchline": "They used their Endor voices.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 21572
+  },
+  {
+    "type": "general",
+    "setup": "I was playing chess with my friend and he said, “Let’s make this interesting.”",
+    "punchline": "So we stopped playing chess.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10082
+  },
+  {
+    "type": "general",
+    "setup": "I used to be a landscape photographer.",
+    "punchline": "But after a while, I just couldn't picture myself in the field anymore.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25253
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the crazy scientist who did experiments on dogs?",
+    "punchline": "She used to walk around town in her lab coat.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5334
+  },
+  {
+    "type": "general",
+    "setup": "I tried an Easter beer.",
+    "punchline": "Too hoppy for me.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45086
+  },
+  {
+    "type": "general",
+    "setup": "I decided to name my pig Ink.",
+    "punchline": "Because it kept running out of the pen.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2600
+  },
+  {
+    "type": "general",
+    "setup": "I heard there was a new store called Moderation.",
+    "punchline": "They have everything in there.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42142
+  },
+  {
+    "type": "general",
+    "setup": "A man is washing his car with his son.",
+    "punchline": "His son says, “Dad, why can't you just use a sponge?”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 50272
+  },
+  {
+    "type": "general",
+    "setup": "I bought a broken marionette recently.",
+    "punchline": "No strings attached.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32122
+  },
+  {
+    "type": "general",
+    "setup": "I started a ship building business in my attic.",
+    "punchline": "Sails are going through the roof!",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10927
+  },
+  {
+    "type": "general",
+    "setup": "I just bought new wind chimes.",
+    "punchline": "It was a pretty sound investment.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 4357
+  },
+  {
+    "type": "general",
+    "setup": "My wife thought I was mad because the only birthday gift I received was this comically miniature playing cards.",
+    "punchline": "It wasn’t a big deal.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15741
+  },
+  {
+    "type": "general",
+    "setup": "My friend wanted me to take care of his extremely fragile pumpkin.",
+    "punchline": "I told him I’d gourd it with my life.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45197
+  },
+  {
+    "type": "general",
+    "setup": "My friend inhaled a huge balloon of helium.",
+    "punchline": "He spoke very highly about the experience.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 50549
+  },
+  {
+    "type": "general",
+    "setup": "I used to work in a clothing store for tall people. I had to quit.",
+    "punchline": "I couldn't stand everyone talking down to me.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 50170
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the dog chasing a car?",
+    "punchline": "He got exhausted.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5934
+  },
+  {
+    "type": "general",
+    "setup": "I have mastered the art of brewing tea.",
+    "punchline": "It is now my special-tea.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35615
+  },
+  {
+    "type": "general",
+    "setup": "My friend always prefers renting out his apartment to Chinese chefs.",
+    "punchline": "They are usually lo mein tenants.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25241
+  },
+  {
+    "type": "general",
+    "setup": "My dad told me that when. I turned 18. I suddenly became a huge nuisance. Before that.",
+    "punchline": "I was only a minor pain.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35209
+  },
+  {
+    "type": "general",
+    "setup": "My wife was hanging something up on the wall and used a few too many pushpins. She asked me what I thought.",
+    "punchline": "I said it looked tacky.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35402
+  },
+  {
+    "type": "general",
+    "setup": "Chewbacca just started playing baseball.",
+    "punchline": "He won Wookie of the Year.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30733
+  },
+  {
+    "type": "general",
+    "setup": "My daughter lost her mood ring.",
+    "punchline": "She's not sure how to feel about it.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10332
+  },
+  {
+    "type": "general",
+    "setup": "I heard the bakers parents were also bakers.",
+    "punchline": "You could say he was bread for the job.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25376
+  },
+  {
+    "type": "general",
+    "setup": "I just bought a Monopoly set, but there aren't any instructions.",
+    "punchline": "I mean, what are the chances.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35688
+  },
+  {
+    "type": "general",
+    "setup": "I just bought a thesaurus and when I got home all the pages were blank.",
+    "punchline": "I have no words to describe how angry I am right now.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10466
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the new grocery store that only sells donuts and bagels?",
+    "punchline": "It's called Hole Foods.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25378
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear that they’re making a vacuum cleaner that just blows air?",
+    "punchline": "Surprisingly, it doesn’t suck.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15874
+  },
+  {
+    "type": "general",
+    "setup": "My friend asked, “Do you think you have what it takes to make your own beer?”",
+    "punchline": "I said, “Just barley.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5307
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the man who quit his job as a can crusher?",
+    "punchline": "It was soda-pressing.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5945
+  },
+  {
+    "type": "general",
+    "setup": "I had a dream that. I was weightless.",
+    "punchline": "I was like 0mg.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35180
+  },
+  {
+    "type": "general",
+    "setup": "I went to a hipster Sushi restaurant.",
+    "punchline": "The only thing on the menu was an eye roll.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12119
+  },
+  {
+    "type": "general",
+    "setup": "My son told me he didn't understand cloning.",
+    "punchline": "I told him, 'that makes two of us'",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10456
+  },
+  {
+    "type": "general",
+    "setup": "Why is Yoda only 99% sure of anything?",
+    "punchline": "Because only a Sith deals in absolutes.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 1044
+  },
+  {
+    "type": "general",
+    "setup": "What do you call an onion that got what was coming to it?",
+    "punchline": "Karma-lized.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12310
+  },
+  {
+    "type": "general",
+    "setup": "I went to the Med school library to get a book on abdominal pain.",
+    "punchline": "Someone had already ripped the appendix out.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30853
+  },
+  {
+    "type": "general",
+    "setup": "My wife woke up in the middle of the night and told me she dreamt of dancing cows.",
+    "punchline": "I told her it must have been a bizarre cowbaret.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45222
+  },
+  {
+    "type": "general",
+    "setup": "My wife keeps taking way too much time cleaning my ties.",
+    "punchline": "She needs a lesson in tie management.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15028
+  },
+  {
+    "type": "general",
+    "setup": "My son said, “I'm going to text my girlfriend back.”",
+    "punchline": "I said, “Why on earth is your girlfriend called Back?”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35553
+  },
+  {
+    "type": "general",
+    "setup": "I haven't been to the gym in so long. I've gone back to calling it.",
+    "punchline": "James.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25522
+  },
+  {
+    "type": "general",
+    "setup": "What happens when a ghost can't pay its mortgage?",
+    "punchline": "Its house gets repossessed.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 8034
+  },
+  {
+    "type": "general",
+    "setup": "It took me two hours to grill a chicken the other day…",
+    "punchline": "And it still didn't tell me why it crossed the road.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 13362
+  },
+  {
+    "type": "general",
+    "setup": "I bought a very high quality one-way elevator.",
+    "punchline": "It has never let me down.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10234
+  },
+  {
+    "type": "general",
+    "setup": "My wife told me to stop singing “I’m a believer” or she’d kill me. I thought she was kidding.",
+    "punchline": "Then I saw her face.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25035
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the guy who only dated women named Esther, sometimes more than one at a time?",
+    "punchline": "He identified as poly-Esther.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25037
+  },
+  {
+    "type": "general",
+    "setup": "My pet pig has laryngitis.",
+    "punchline": "I think it's disgruntled.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 3564
+  },
+  {
+    "type": "general",
+    "setup": "I went to the doctor and he said i was going deaf.",
+    "punchline": "It's been 3 weeks and I have not heard from him since.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 22213
+  },
+  {
+    "type": "general",
+    "setup": "My son wished me Happy Father's Day this morning. I said Thanks.",
+    "punchline": "I couldn't have done it without you.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25299
+  },
+  {
+    "type": "general",
+    "setup": "My wife asked if I'd be available to drain some vegetables next week.",
+    "punchline": "I said I'd check my colander.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30360
+  },
+  {
+    "type": "general",
+    "setup": "I used to work at a fire hydrant factory.",
+    "punchline": "I could never find a place to park!",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25032
+  },
+  {
+    "type": "general",
+    "setup": "I bought a greyhound today and my wife asked me, “Are you going to race him?”",
+    "punchline": "“Of course not,” I replied. “He's faster than me.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10243
+  },
+  {
+    "type": "general",
+    "setup": "My wife didn’t believe me when I said that I would give our daughter a silly name.",
+    "punchline": "So I decided to call her Bluff.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45788
+  },
+  {
+    "type": "general",
+    "setup": "I asked my friend, an interior decorator, what trends are popular right now…",
+    "punchline": "He said chimneys are through the roof.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25227
+  },
+  {
+    "type": "general",
+    "setup": "I asked my ancient rome professor if he knew. Harry. Potter.",
+    "punchline": "He asked me which one.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25331
+  },
+  {
+    "type": "general",
+    "setup": "I was going to write a joke about people who live in the apartment upstairs.",
+    "punchline": "But that’s another story.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30529
+  },
+  {
+    "type": "general",
+    "setup": "I was supposed to build a playground for my little brother, but I accidentally broke it.",
+    "punchline": "My dad said he'll let this slide for now.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10365
+  },
+  {
+    "type": "general",
+    "setup": "My son asked me what acorns are. I said, “Trees.” He said, “Really?”",
+    "punchline": "I said, “In a nutshell, yeah.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35847
+  },
+  {
+    "type": "general",
+    "setup": "What's it called when a baseball official sitting on a footstool tips over?",
+    "punchline": "The Fall of the Ottoman Umpire.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 17603
+  },
+  {
+    "type": "general",
+    "setup": "I have two sons, 5 and 6.",
+    "punchline": "We're not very good at naming things in our house.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 22036
+  },
+  {
+    "type": "general",
+    "setup": "I saw my friend Jacqueline standing next to a pool table. I asked her, “Where is your cue?”",
+    "punchline": "She said, “Right after the C.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45072
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the horse who couldn't pay its mortgage?",
+    "punchline": "His income wasn't stable enough.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 7594
+  },
+  {
+    "type": "general",
+    "setup": "A man was interviewed about falling off the Eiffel Tower and surviving. “What happened?”",
+    "punchline": "“Eiffel.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45310
+  },
+  {
+    "type": "general",
+    "setup": "I had to replace my chain saw.",
+    "punchline": "The old one just wasn't cutting it anymore.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5182
+  },
+  {
+    "type": "general",
+    "setup": "I used to work on a ranch that had 99 cattle but when.",
+    "punchline": "I rounded them up there was 100.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45134
+  },
+  {
+    "type": "general",
+    "setup": "My wife told our son, “Go brush your teeth with your sister.”",
+    "punchline": "Me from the other room: “No, use a toothbrush.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5753
+  },
+  {
+    "type": "general",
+    "setup": "I was telling my daughter how sometimes I feel really high and sometimes I feel really low.",
+    "punchline": "She said, Dad, get off the swing.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5068
+  },
+  {
+    "type": "general",
+    "setup": "My dad worked in a pizza shop through college so he could afford to eat something other than ramen.",
+    "punchline": "He was kneading the dough.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 18275
+  },
+  {
+    "type": "general",
+    "setup": "My friend. Ella pointed at a nut and asked what it was. I said that's a…",
+    "punchline": "Nutella.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45664
+  },
+  {
+    "type": "general",
+    "setup": "I have a really bad wifi connection on my farm.",
+    "punchline": "I moved the router to the barn Now I have stable wifi.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25475
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the streaker nun?",
+    "punchline": "She did it out of habit.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45101
+  },
+  {
+    "type": "general",
+    "setup": "I was almost in a documentary about knives…. Sadly…",
+    "punchline": "I didn’t make the cut.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2333
+  },
+  {
+    "type": "general",
+    "setup": "A scientist visited my garden and killed all my mint plants.",
+    "punchline": "Now they're ex-spearmints.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 8181
+  },
+  {
+    "type": "general",
+    "setup": "What's a baseball players favorite dessert?",
+    "punchline": "Bunt cake.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 21432
+  },
+  {
+    "type": "general",
+    "setup": "My dad walked into the kitchen.",
+    "punchline": "Threw some peanuts on the table and said this place is nuts.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45211
+  },
+  {
+    "type": "general",
+    "setup": "My dad likes to sit in his front yard chasing kids off his property.",
+    "punchline": "Like some Lawn Enforcement Officer.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35200
+  },
+  {
+    "type": "general",
+    "setup": "My friend is making a lot of easy money by photographing salmon dressed in human clothes.",
+    "punchline": "It’s like shooting fish in apparel.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15002
+  },
+  {
+    "type": "general",
+    "setup": "My friend says. I look better without glasses. But honestly,.",
+    "punchline": "I can’t look without them at all!",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32306
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the changes to Darwin’s theory?",
+    "punchline": "It’s evolving.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25403
+  },
+  {
+    "type": "general",
+    "setup": "My son has apparently bought me a compass after finding out I have dyslexia.",
+    "punchline": "That's NEWS to me.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35539
+  },
+  {
+    "type": "general",
+    "setup": "My dad finally explained the word many to me.",
+    "punchline": "It meant a lot.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32080
+  },
+  {
+    "type": "general",
+    "setup": "My friend passed away after drinking an out of date coffee.",
+    "punchline": "I just hope it was instant.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45145
+  },
+  {
+    "type": "general",
+    "setup": "My son said he is marrying his girlfriend, who is a tailor.",
+    "punchline": "Well, she does suit him.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32288
+  },
+  {
+    "type": "general",
+    "setup": "My wife emailed me a photo of our first date, but I couldn’t open the file.",
+    "punchline": "I have trouble with emotional attachments.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45753
+  },
+  {
+    "type": "general",
+    "setup": "I told my dad that i saw a few Carpenter ants in the garage.",
+    "punchline": "He asked if they had a hard hat and tool belts.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45250
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear the one about the briefcase thief?",
+    "punchline": "It was an open and shut case.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42309
+  },
+  {
+    "type": "general",
+    "setup": "I just found out I'm colour blind.",
+    "punchline": "The diagnosis came completely out of the purple.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5579
+  },
+  {
+    "type": "general",
+    "setup": "It's really easy to cook noodles in a public garden.",
+    "punchline": "Just a wok in the park.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2401
+  },
+  {
+    "type": "general",
+    "setup": "I have discovered the optimal ratio of cabbage to mayo.",
+    "punchline": "And I shall name it Cole's law.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35211
+  },
+  {
+    "type": "general",
+    "setup": "My wife: Why don’t you stop telling terrible Dad jokes and write a book instead. Me: That’s.",
+    "punchline": "A novel idea.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5673
+  },
+  {
+    "type": "general",
+    "setup": "I was shopping for a mirror.",
+    "punchline": "And the clerk ask me what kind of mirror I wanted, I said a reflective one.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25549
+  },
+  {
+    "type": "general",
+    "setup": "I bought a bad thesaurus the other day.",
+    "punchline": "Not only was it terrible, it was terrible.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35734
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the kid who tried to learn Karate on his own?",
+    "punchline": "Well, after a lot of trial and error, he finally came to his Senseis.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45187
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the horseback-riding business that got shut down by the IRS?",
+    "punchline": "Apparently they were paying their employees under the stable.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5769
+  },
+  {
+    "type": "general",
+    "setup": "The best fishing jokes.",
+    "punchline": "Start with a good hook.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10849
+  },
+  {
+    "type": "general",
+    "setup": "I have psychic powers. For example: right now…",
+    "punchline": "I can sense you don’t believe me.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35761
+  },
+  {
+    "type": "general",
+    "setup": "I went to a seafood party last night. I had so much fun.",
+    "punchline": "I pulled a muscle.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45756
+  },
+  {
+    "type": "general",
+    "setup": "I want to open a fishing supply store that only sells circuit breakers and home lighting supplies.",
+    "punchline": "I'd call it The Bait and Switch.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 9642
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear they're making a Titanic prequel?",
+    "punchline": "I hear it's riveting.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35447
+  },
+  {
+    "type": "general",
+    "setup": "My wife at the furniture store: “I’m looking for a small ottoman.”",
+    "punchline": "Me: “So, an ottoboy?”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45776
+  },
+  {
+    "type": "general",
+    "setup": "My dad is cooking wild salmon for dinner.",
+    "punchline": "I hope they settle down before I put them on the grill.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10200
+  },
+  {
+    "type": "general",
+    "setup": "My son's math teacher called him an average student.",
+    "punchline": "I told him That's awfully mean.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15458
+  },
+  {
+    "type": "general",
+    "setup": "My wife says she’s leaving me because she thinks I’m too obsessed with astronomy.",
+    "punchline": "What planet is she on.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30615
+  },
+  {
+    "type": "general",
+    "setup": "I decided to sell my vacuum cleaner.",
+    "punchline": "Well, it was just collecting dust.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25171
+  },
+  {
+    "type": "general",
+    "setup": "My daughter emptied a bag of dry beans inside my van.",
+    "punchline": "The van has never had so much legume!",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35572
+  },
+  {
+    "type": "general",
+    "setup": "My friend Jay had twin daughters, and decided to name them after him.",
+    "punchline": "They are named Kay and Elle.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45705
+  },
+  {
+    "type": "general",
+    "setup": "I decided to install a new water heater today.",
+    "punchline": "It's a tankless job, but someone has to do it.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12367
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the accountant who hated negative numbers?",
+    "punchline": "He would stop at nothing to avoid them.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 6108
+  },
+  {
+    "type": "general",
+    "setup": "My daughter asked me, Daddy why do I have to go to bed.",
+    "punchline": "I replied, Because the bed wont come to you.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35815
+  },
+  {
+    "type": "general",
+    "setup": "My dad never loved me as a child.",
+    "punchline": "I don't blame him though, considering I wasn't born until he was about 30 years old.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42011
+  },
+  {
+    "type": "general",
+    "setup": "I was going to make a joke about procrastinating.",
+    "punchline": "Eh, I’ll do it la—",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5535
+  },
+  {
+    "type": "general",
+    "setup": "I saw a suspicious-looking guy around my yard yesterday. I sternly told him I thought he was a thief.",
+    "punchline": "I hope he doesn't take a fence.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5920
+  },
+  {
+    "type": "general",
+    "setup": "I was going to tell a joke about time travel,.",
+    "punchline": "But you didn't get it.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5876
+  },
+  {
+    "type": "general",
+    "setup": "I was robbed by someone in a pig mask.",
+    "punchline": "The swine.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42100
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the barber who went bankrupt?",
+    "punchline": "He couldn't afford toupée his bills.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 22190
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about that guy who spent his whole life shaving sheep?",
+    "punchline": "They say he died from shear boredom.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 32025
+  },
+  {
+    "type": "general",
+    "setup": "What did the tie say to the hat?",
+    "punchline": "You go on ahead, I’ll just hang around.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2287
+  },
+  {
+    "type": "general",
+    "setup": "Why was Darth Vader upset when he heard George Michael will only play new songs at his concerts?",
+    "punchline": "He found his lack of Faith disturbing.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 27859
+  },
+  {
+    "type": "general",
+    "setup": "My son said, “Dad, I have to pee very badly.”",
+    "punchline": "I said, “Son, you’re 14. You should be pretty good at that by now.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45742
+  },
+  {
+    "type": "general",
+    "setup": "I was once a trusted member of a totally secret cooking society. But they kicked me out.",
+    "punchline": "For spilling the beans.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15350
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the man who slipped on a banana and sued?",
+    "punchline": "He won the trial but got overturned on a peel.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35213
+  },
+  {
+    "type": "general",
+    "setup": "I was talking to a rancher today. I said, “I have 54 sheep. Can you round them up for me?”",
+    "punchline": "“Sure,” he said. “60.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 30196
+  },
+  {
+    "type": "general",
+    "setup": "My wife found out I was cheating after she discovered the letters I was hiding from her.",
+    "punchline": "She’s never going to play Scrabble with me again!",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35525
+  },
+  {
+    "type": "general",
+    "setup": "The medical examiner’s office was told to reduce their budget.",
+    "punchline": "So they had to cut coroners.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 13230
+  },
+  {
+    "type": "general",
+    "setup": "I told my wife not to drop the lettuce, but she did anyway.",
+    "punchline": "Heads rolled.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15169
+  },
+  {
+    "type": "general",
+    "setup": "My wife just told me to not make any jokes whilst she's actually giving birth.",
+    "punchline": "I said I'd avoid any laboured puns.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45686
+  },
+  {
+    "type": "general",
+    "setup": "I asked a friend what he thought of dry ice.",
+    "punchline": "He said it was absolutely sublime.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45139
+  },
+  {
+    "type": "general",
+    "setup": "My Dad once handed me a phone made of ice I asked what it was for, he shrugged and said I don't know.",
+    "punchline": "Think it's a cold caller.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35748
+  },
+  {
+    "type": "general",
+    "setup": "A man from. Michigan is a Michigander. A woman from. Michigan is a…",
+    "punchline": "Michigoose.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35467
+  },
+  {
+    "type": "general",
+    "setup": "A salesman told me I should consider buying a coffin.",
+    "punchline": "I said That's the last thing I need.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 23651
+  },
+  {
+    "type": "general",
+    "setup": "I was going to try out a new spice recipe for my burgers. But…",
+    "punchline": "I just didn't have the thyme.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5302
+  },
+  {
+    "type": "general",
+    "setup": "My sister and her college roommate both bought mini fridges and now they have two.",
+    "punchline": "You can never have two mini fridges.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 24003
+  },
+  {
+    "type": "general",
+    "setup": "I just got my degree in Sky Diving.",
+    "punchline": "I had to drop out to graduate.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 42349
+  },
+  {
+    "type": "general",
+    "setup": "My wife was just conned into buying an awful used mirror.",
+    "punchline": "It reflects poorly on her.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15868
+  },
+  {
+    "type": "general",
+    "setup": "My dad saw my shaker cup Dad: Why is there a spring in it.",
+    "punchline": "Are you trying to make spring water.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45640
+  },
+  {
+    "type": "general",
+    "setup": "I bought my friend an elephant for their room. They said, “Thank you.”",
+    "punchline": "I said, “Don’t mention it.”",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45638
+  },
+  {
+    "type": "general",
+    "setup": "I saw the police chasing a guy down the street, who'd just stolen an inexpensive board game.",
+    "punchline": "It was a real trivial pursuit.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25155
+  },
+  {
+    "type": "general",
+    "setup": "I have 3 pairs of Star Wars socks, each pair is missing one sock.",
+    "punchline": "Each pair of Star Wars socks has a Rogue One.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 669
+  },
+  {
+    "type": "general",
+    "setup": "My wife says I only have two faults I don't listen.",
+    "punchline": "And something else.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35144
+  },
+  {
+    "type": "general",
+    "setup": "I was on Wheel of Fortune, and I wrote Jack on my name tag. That's not my real name.",
+    "punchline": "I just wanted to make Pat say Jack.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45292
+  },
+  {
+    "type": "general",
+    "setup": "I got lost in a cornfield.",
+    "punchline": "I couldn't wait to get out of the maize.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15872
+  },
+  {
+    "type": "general",
+    "setup": "My friend told me i couldn't make a percussion-like sound by moving my fingers against each other.",
+    "punchline": "That's when i snapped.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 50104
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the French little pig?",
+    "punchline": "It went “oui, oui, oui,” all the way home.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 22179
+  },
+  {
+    "type": "general",
+    "setup": "I asked a black belt if he could give me some karate advice. Then…",
+    "punchline": "I realised belts can't talk.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 25467
+  },
+  {
+    "type": "general",
+    "setup": "I got kicked out of college for plagiarizing. Ulysses.",
+    "punchline": "The dean told me it was not a time to re-Joyce.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 21923
+  },
+  {
+    "type": "general",
+    "setup": "I saw a car on the side of the road and said that car is dead.",
+    "punchline": "I could see it's tow tag.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15574
+  },
+  {
+    "type": "general",
+    "setup": "I got the words 'Jacuzzi' and 'yakuza' confused.",
+    "punchline": "Now I'm in hot water with the japanese mafia.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5716
+  },
+  {
+    "type": "general",
+    "setup": "I saw a lion with yellow flowers in his mane.",
+    "punchline": "He was a dandelion.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35113
+  },
+  {
+    "type": "general",
+    "setup": "Did you hear about the pilot who aced his final exams in college?",
+    "punchline": "He winged it.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 4161
+  },
+  {
+    "type": "general",
+    "setup": "I had to leave my job as a cul-de-sac designer.",
+    "punchline": "It was such a dead end job.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 15056
+  },
+  {
+    "type": "general",
+    "setup": "I was hooked on auctions after only going once…",
+    "punchline": "Going twice…",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 10768
+  },
+  {
+    "type": "general",
+    "setup": "I just won a million bucks.",
+    "punchline": "What am I gonna do with all these deer.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45740
+  },
+  {
+    "type": "general",
+    "setup": "I have observed that people who always turn right are invariably on time.",
+    "punchline": "They're clockwise.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35608
+  },
+  {
+    "type": "general",
+    "setup": "My son used to swallow coins when he was younger, but doesn’t do that anymore.",
+    "punchline": "I’ve definitely seen some change in him.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5110
+  },
+  {
+    "type": "general",
+    "setup": "I just bought a book about lamps.",
+    "punchline": "In case I wanted to do some light reading.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 50637
+  },
+  {
+    "type": "general",
+    "setup": "I have a question for you all.",
+    "punchline": "What do you get when you cross a joke with a rhetorical question?",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45730
+  },
+  {
+    "type": "general",
+    "setup": "My wife's parents are both attorneys.",
+    "punchline": "I hate in when the at-laws visit.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35738
+  },
+  {
+    "type": "general",
+    "setup": "My dad just retired and has taken up tinkering around with antique clocks.",
+    "punchline": "He says they help pass the time.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 45160
+  },
+  {
+    "type": "general",
+    "setup": "Who looks after a Jedi's robes?",
+    "punchline": "Mannequin Skywalker.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 2004
+  },
+  {
+    "type": "general",
+    "setup": "My wife just told me that she is a body builder.",
+    "punchline": "I'm so excited to be a dad in 9 months.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 5546
+  },
+  {
+    "type": "general",
+    "setup": "My wife was eating noodles with my son.",
+    "punchline": "So I said, Here, eat with these chopsticks instead.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 12014
+  },
+  {
+    "type": "general",
+    "setup": "I just finished reading a book called Like oranges but smaller by. Amanda.",
+    "punchline": "Rin.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 35754
+  }
+]
