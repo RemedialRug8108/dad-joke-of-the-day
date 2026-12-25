@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5efe3">
+    <title>Dad Joke of the Day</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100dvh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f5efe3;
+            font-family: Georgia, serif;
+            color: #29251f;
+            padding: 24px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 500px;
+            padding: 40px 28px;
+            background: #fffdf8;
+            border-radius: 24px;
+            box-shadow: 0 8px 40px rgba(0,0,0,0.07);
+            text-align: center;
+        }
+
+        .date {
+            font-size: 14px;
+            color: #85735c;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin: 18px 0 24px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #e5ddd0;
+            margin: 28px 0;
+        }
+
+        .setup {
+            font-size: 25px;
+            font-weight: bold;
+            line-height: 1.5;
+        }
+
+        .punchline {
+            font-size: 21px;
+            line-height: 1.5;
+            margin-top: 18px;
+        }
+
+        .tomorrow {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            color: #85735c;
+        }
+
+        .dedication {
+            font-size: 15px;
+            color: #85735c;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="card">
+
+        <p class="date" id="date"></p>
+
+        <h1>Dad Joke of the Day</h1>
+
+        <hr>
+
+        <div class="setup" id="setup">
+            Loading today's joke...
+        </div>
+
+        <div class="punchline" id="punchline"></div>
+
+        <hr>
+
+        <p class="tomorrow">
+            Come back tomorrow for another joke!
+        </p>
+
+        <p class="dedication">
+            Made for Dad ❤️
+        </p>
+
+    </main>
+
+    <script>
+        const startDate = Date.UTC(2026, 11, 25);
+        const millisecondsPerDay = 86400000;
+
+        let jokes = [];
+
+        async function loadJokes() {
+            try {
+                const response = await fetch("./jokes.json");
+
+                if (!response.ok) {
+                    throw new Error("Unable to load jokes");
+                }
+
+                const data = await response.json();
+
+                const seen = new Set();
+
+                jokes = data.filter(joke => {
+                    if (
+                        joke.type !== "general" ||
+                        !joke.setup ||
+                        !joke.punchline
+                    ) return false;
+
+                    const key = joke.setup
+                        .toLowerCase()
+                        .trim()
+                        .replace(/\s+/g, " ");
+
+                    if (seen.has(key)) return false;
+
+                    seen.add(key);
+                    return true;
+                });
+
+                if (jokes.length === 0) {
+                    throw new Error("No jokes found");
+                }
+
+                showDailyJoke();
+
+                setInterval(showDailyJoke, 30000);
+
+            } catch (error) {
+                document.getElementById("setup").textContent =
+                    "Oops! The jokes are taking a coffee break.";
+
+                document.getElementById("punchline").textContent =
+                    "Please refresh the page.";
+            }
+        }
+
+        function showDailyJoke() {
+            const today = new Date();
+
+            // Optional preview for testing tomorrow's joke.
+            const params = new URLSearchParams(location.search);
+
+            if (params.get("preview") === "tomorrow") {
+                today.setDate(today.getDate() + 1);
+            }
+
+            const currentDate = Date.UTC(
+                today.getFullYear(),
+                today.getMonth(),
+                today.getDate()
+            );
+
+            const daysPassed = Math.max(
+                0,
+                Math.floor(
+                    (currentDate - startDate) / millisecondsPerDay
+                )
+            );
+
+            const jokeIndex = daysPassed % jokes.length;
+            const joke = jokes[jokeIndex];
+
+            document.getElementById("date").textContent =
+                today.toLocaleDateString("en-US", {
+                    weekday: "long",
+                    month: "long",
+                    day: "numeric",
+                    year: "numeric"
+                });
+
+            document.getElementById("setup").textContent =
+                joke.setup;
+
+            document.getElementById("punchline").textContent =
+                joke.punchline;
+        }
+
+        loadJokes();
+    </script>
+
+</body>
+</html>
