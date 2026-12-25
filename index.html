@@ -112,7 +112,7 @@
 
         async function loadJokes() {
             try {
-                const response = await fetch("./jokes.json");
+                const response = await fetch("./jokes-curated.json");
 
                 if (!response.ok) {
                     throw new Error("Unable to load jokes");
