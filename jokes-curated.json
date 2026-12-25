@@ -64,17 +64,17 @@
   },
   {
     "type": "general",
+    "setup": "My son Luke loves that we named our children after Star Wars characters.",
+    "punchline": "Our daughter Chewbacca, not so much.",
+    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
+    "source_row": 17202
+  },
+  {
+    "type": "general",
     "setup": "A man selling a mattress asked, “Do you want to buy this mattress?”",
     "punchline": "“I'm not sure. I'll have to sleep on it.”",
     "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
     "source_row": 25312
-  },
-  {
-    "type": "general",
-    "setup": "My wife believes in psychics, and I don’t.",
-    "punchline": "So we had to settle for a happy medium.",
-    "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
-    "source_row": 5836
   },
   {
     "type": "general",
@@ -99,10 +99,10 @@
   },
   {
     "type": "general",
-    "setup": "My son Luke loves that we named our children after Star Wars characters.",
-    "punchline": "Our daughter Chewbacca, not so much.",
+    "setup": "My wife believes in psychics, and I don’t.",
+    "punchline": "So we had to settle for a happy medium.",
     "source": "shuttie/dadjokes (Reddit Dad Jokes dataset)",
-    "source_row": 17202
+    "source_row": 5836
   },
   {
     "type": "general",
